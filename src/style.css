@@ -16,4 +16,158 @@ img {
   width: 100%;
 }
 
-/* Add your styles below */
+
+:root {
+  --color-white: #ffffff;
+  --color-green: #1db954;
+  --color-black: #000000;
+  --color-dark-grey: #1e1e1e;
+  --color-muted-grey: #b3b3b3;
+  --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-dark-grey);
+  color: var(--color-white);
+}
+
+a {
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-green);
+}
+
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  background-color: var(--color-black);
+}
+
+header .logo {
+  width: 120px;
+}
+
+header h1 {
+  color: var(--color-green);
+  font-size: 1.75rem;
+}
+
+header nav {
+  display: flex;
+  gap: 30px;
+}
+
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+main h2 {
+  color: var(--color-green);
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+
+.playlists ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.playlists li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: var(--color-black);
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.playlists img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.playlists p {
+  font-weight: bold;
+}
+
+
+.albums {
+  margin-top: 40px;
+}
+
+.albums ul {
+  display: grid;
+  grid-template-columns: repeat(4, 180px);
+  gap: 20px;
+}
+
+.albums figure {
+  display: flex;
+  flex-direction: column;
+}
+
+.albums img {
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.albums figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.albums .title {
+  font-weight: bold;
+}
+
+.albums .artist {
+  font-size: 0.9rem;
+  color: var(--color-muted-grey);
+}
+
+
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+footer a {
+  color: var(--color-green);
+  text-decoration: underline;
+}
+
+
+@media (max-width: 700px) {
+  header {
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .playlists ul {
+    grid-template-columns: 1fr;
+  }
+
+  .albums ul {
+    grid-template-columns: repeat(2, 180px);
+    justify-content: center;
+  }
+}
